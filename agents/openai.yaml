@@ -1,6 +1,6 @@
 interface:
   display_name: "思健大王总结的提示词堆"
-  short_description: "读懂内容后主动匹配与组合已收录写法，设计机位动作和素材方案，支持持续收录"
-  default_prompt: "请使用 $sijian-dawang-prompt-library，理解我提供的内容，自行选择或组合库中的合适写法，给出提示词和必要的素材清单。"
+  short_description: "跨题材补全丰富严谨的画面与逻辑，推算紧凑节奏，直接沟通并交付完整提示词"
+  default_prompt: "请使用 $sijian-dawang-prompt-library，根据我的主要内容主动设计丰富严谨的完整提示词，推算不拖沓的节奏并复查逻辑；发现问题或更高效的方法直接说，关键创作分歧结合 grill-me 高效沟通。"
 policy:
   allow_implicit_invocation: true
