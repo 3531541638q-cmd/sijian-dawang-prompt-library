@@ -28,5 +28,6 @@
 - [范例索引](references/index.md)
 - [分镜与导演应用方法](references/directing-playbook.md)
 - [画面执行与逻辑复查](references/execution-logic.md)
+- [表演与时长审查](references/performance-timing-review.md)：口播动作、语气、台词校时、本人动态参考串用、手持取景及分项验收，含实际失败案例。
 
 技能标识：`sijian-dawang-prompt-library`。使用完整技能时请保留 `agents/` 和整个 `references/` 目录。
